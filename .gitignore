@@ -62,3 +62,6 @@ release/Xbox360Package.vsix
 release/Find-Xdk.ps1
 release/_stage/
 release/*.zip
+
+# Visual Studio build logs
+test/**/*.log
